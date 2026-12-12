@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STREET COURT — турнир 3×3</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header container">
+    <a class="logo" href="#home">STREET COURT</a>
+    <button class="menu-toggle" data-menu-toggle aria-controls="main-nav" aria-expanded="false">Меню <span aria-hidden="true">☰</span></button>
+    <nav id="main-nav" data-menu aria-label="Главная навигация" hidden>
+      <a href="#about">О турнире</a>
+      <a href="#format">Формат</a>
+      <a href="#schedule">Расписание</a>
+    </nav>
+    <button class="button header-button" data-open-form>Регистрация</button>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow orange">МОСКВА / 18–19 ИЮЛЯ 2027</p>
+        <h1>STREET<br> COURT</h1>
+        <p class="hero-tagline">Твой город. Твоя площадка. Твоя игра.</p>
+        <p class="muted hero-description">Открытый турнир по уличному баскетболу 3×3.</p>
+        <button class="button" data-open-form>Собрать команду</button>
+      </div>
+      <img class="hero-art" src="assets/hero.svg" alt="Баскетбольный мяч с тенью">
+      <span class="season">SUMMER 27</span>
+    </section>
+
+    <div class="marquee" data-marquee aria-label="Play. Compete. Dominate.">
+      <div class="marquee-track" aria-hidden="true">
+        <span>PLAY. COMPETE. DOMINATE / PLAY. COMPETE. DOMINATE / &nbsp;</span>
+        <span>PLAY. COMPETE. DOMINATE / PLAY. COMPETE. DOMINATE /&nbsp;</span>
+      </div>
+    </div>
+
+    <section class="about light" id="about">
+      <div class="container">
+        <p class="eyebrow">О ТУРНИРЕ</p>
+        <div class="about-intro">
+          <h2>ИГРА НА<br> УЛИЦАХ.</h2>
+          <p>Два дня баскетбола под открытым небом.<br> Собери команду, выходи на площадку<br> и покажи, на что способен.</p>
+        </div>
+        <div class="stats">
+          <div><strong>32</strong><span>КОМАНДЫ</span></div>
+          <div><strong>2</strong><span>ДНЯ ИГРЫ</span></div>
+          <div><strong>3×3</strong><span>ФОРМАТ</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="format container" id="format">
+      <p class="eyebrow orange">ФОРМАТ</p>
+      <h2>ПРАВИЛА ИГРЫ</h2>
+      <div class="rules">
+        <article><span class="eyebrow orange">01</span><h3>3 НА 3</h3><p class="muted">Три игрока на площадке</p></article>
+        <article><span class="eyebrow orange">02</span><h3>10 МИНУТ</h3><p class="muted">Или до 21 очка</p></article>
+        <article><span class="eyebrow orange">03</span><h3>16+</h3><p class="muted">Открытая категория</p></article>
+      </div>
+    </section>
+
+    <section class="schedule light" id="schedule">
+      <div class="container">
+        <p class="eyebrow">РАСПИСАНИЕ</p>
+        <h2>ДВА ДНЯ. ОДНА ЦЕЛЬ.</h2>
+        <div class="schedule-tabs" role="tablist" aria-label="Дни турнира" data-tabs>
+          <button id="day-18-tab" role="tab" aria-selected="true" aria-controls="day-18" data-tab class="active">18 ИЮЛЯ</button>
+          <button id="day-19-tab" role="tab" aria-selected="false" aria-controls="day-19" data-tab tabindex="-1">19 ИЮЛЯ</button>
+        </div>
+        <div id="day-18" role="tabpanel" aria-labelledby="day-18-tab" tabindex="0" data-panel>
+          <div class="schedule-row"><h3>18 ИЮЛЯ</h3><p>Регистрация / Групповой этап</p><img class="schedule-icon" src="assets/arrow.png" alt=""></div>
+        </div>
+        <div id="day-19" role="tabpanel" aria-labelledby="day-19-tab" tabindex="0" data-panel hidden>
+          <div class="schedule-row"><h3>19 ИЮЛЯ</h3><p>Плей-офф / Финал / Награждение</p><img class="schedule-icon" src="assets/arrow.png" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="venue container">
+      <div class="venue-copy">
+        <p class="eyebrow orange">ПЛОЩАДКА</p>
+        <h2>ВСТРЕЧАЕМСЯ<br> НА КОРТЕ.</h2>
+        <p class="venue-description">Открытая площадка. Два дня игры.<br> Место, где решает твоя команда.</p>
+        <div class="venue-address"><h3>АДРЕС ПЛОЩАДКИ УТОЧНЯЕТСЯ</h3><p class="muted">Точную локацию и схему проезда<br> опубликуем перед турниром.</p></div>
+      </div>
+      <figure><img src="assets/court.svg" alt="Схема половины баскетбольного корта с тремя позициями игроков"><figcaption>СХЕМА ИГРОВОЙ ЗОНЫ 3×3</figcaption></figure>
+    </section>
+
+    <section class="participation light" id="participation">
+      <div class="container"><p class="eyebrow">КАК УЧАСТВОВАТЬ</p><h2>ОТ ЗАЯВКИ ДО ПЕРВОГО БРОСКА.</h2></div>
+      <div class="slider" data-slider role="region" aria-roledescription="карусель" aria-label="Как участвовать" tabindex="0">
+        <div class="slider-track" data-track>
+          <article class="step"><span class="step-number">01</span><h3>СОБЕРИ КОМАНДУ</h3><p>Три игрока на площадке.<br> Выберите название команды<br> и определите капитана.</p></article>
+          <article class="step"><span class="step-number">02</span><h3>ОСТАВЬ ЗАЯВКУ</h3><p>Укажите состав команды<br> и контакт капитана для связи<br> с организаторами.</p></article>
+          <article class="step"><span class="step-number">03</span><h3>ВЫХОДИ НА КОРТ</h3><p>Дождитесь подтверждения<br> участия и получите информацию<br> о месте и времени игр.</p></article>
+        </div>
+        <button class="slider-arrow previous" data-previous aria-label="Предыдущий шаг">←</button>
+        <button class="slider-arrow next" data-next aria-label="Следующий шаг">→</button>
+      </div>
+      <p class="slide-counter" data-counter aria-live="polite">01 / 03</p>
+    </section>
+
+    <section class="faq container" id="faq">
+      <p class="eyebrow orange">ПЕРЕД ИГРОЙ</p>
+      <h2>ЕСТЬ ВОПРОСЫ?</h2>
+      <div class="faq-list">
+        <div class="faq-item"><h3><button class="faq-question" data-question aria-expanded="false" aria-controls="answer-1" id="question-1"><span class="faq-number">01</span><span>Сколько человек в команде?</span><span class="faq-arrow" aria-hidden="true">⌄</span></button></h3><p id="answer-1" aria-labelledby="question-1" hidden>На площадке играют трое. Есть возможность участия запасного игрока.</p></div>
+        <div class="faq-item"><h3><button class="faq-question" data-question aria-expanded="false" aria-controls="answer-2" id="question-2"><span class="faq-number">02</span><span>Кто может участвовать?</span><span class="faq-arrow" aria-hidden="true">⌄</span></button></h3><p id="answer-2" aria-labelledby="question-2" hidden>Игроки от 16 лет. Турнир проходит в открытой категории.</p></div>
+        <div class="faq-item"><h3><button class="faq-question" data-question aria-expanded="false" aria-controls="answer-3" id="question-3"><span class="faq-number">03</span><span>Сколько стоит участие?</span><span class="faq-arrow" aria-hidden="true">⌄</span></button></h3><p id="answer-3" aria-labelledby="question-3" hidden>Стоимость и условия регистрации будут объявлены дополнительно.</p></div>
+        <div class="faq-item"><h3><button class="faq-question" data-question aria-expanded="false" aria-controls="answer-4" id="question-4"><span class="faq-number">04</span><span>Как узнать время своей игры?</span><span class="faq-arrow" aria-hidden="true">⌄</span></button></h3><p id="answer-4" aria-labelledby="question-4" hidden>Расписание матчей опубликуем после завершения регистрации команд.</p></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>ТВОЙ ВЫХОД<br> НА ПЛОЩАДКУ.</h2>
+        <p>Собери команду и стань частью STREET COURT.</p>
+        <button class="button button-dark" data-open-form>Подать заявку</button>
+        <footer><a class="logo" href="#home">STREET / COURT</a><span>© 2027 / Концепт турнира</span><span>VK / TELEGRAM</span></footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Нативное окно само удерживает фокус и закрывается клавишей Escape. -->
+  <dialog class="registration" data-modal aria-labelledby="form-title">
+    <button class="close-modal" data-close-modal aria-label="Закрыть форму">×</button>
+    <p class="eyebrow orange">STREET COURT / 2027</p>
+    <h2 id="form-title">ЗАЯВКА КОМАНДЫ</h2>
+    <p class="form-note">Заполните данные команды и капитана.</p>
+    <form id="registration-form" data-form novalidate>
+      <label>Название команды<input name="team" data-field aria-describedby="error-team" required maxlength="60" autocomplete="organization" placeholder="Название вашей команды"><span class="field-error" id="error-team" hidden></span></label>
+      <label>Имя капитана<input name="captain" data-field aria-describedby="error-captain" required maxlength="80" autocomplete="name" placeholder="Имя и фамилия"><span class="field-error" id="error-captain" hidden></span></label>
+      <label>Телефон<input type="tel" name="phone" data-field aria-describedby="error-phone" required minlength="7" maxlength="25" autocomplete="tel" pattern="[+0-9() \-]{7,25}" placeholder="+7 (999) 123-45-67"><span class="field-error" id="error-phone" hidden></span></label>
+      <label>Email<input type="email" name="email" data-field aria-describedby="error-email" required autocomplete="email" placeholder="team@example.com"><span class="field-error" id="error-email" hidden></span></label>
+      <label>Состав команды<textarea name="players" data-field aria-describedby="error-players" required maxlength="500" rows="3" placeholder="Имена трёх игроков и запасного (если есть)"></textarea><span class="field-error" id="error-players" hidden></span></label>
+      <label class="consent"><input type="checkbox" name="consent" data-field required aria-describedby="error-consent"><span>Согласен на обработку данных для участия в турнире</span></label>
+      <span class="field-error" id="error-consent" hidden></span>
+      <button class="button" type="submit">Проверить заявку</button>
+      <p class="form-note">Демонстрационная форма. Данные не отправляются.</p>
+      <p class="form-result" data-result role="status" hidden>Все поля заполнены. Для отправки заявки организаторам необходимо подключить сервер.</p>
+    </form>
+  </dialog>
+  <aside class="cookies" data-cookies aria-label="Уведомление о cookies">
+    <p>Это учебный сайт. Cookies не используются. Закрытие этого уведомления запоминается только до перезагрузки страницы.</p>
+    <button class="button" data-close-cookies>Понятно</button>
+  </aside>
+</body>
+</html>
