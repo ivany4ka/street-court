@@ -299,3 +299,50 @@ form .button { width: 100%; justify-content: center; margin-top: 22px; font-size
 @media (prefers-reduced-motion: reduce) {
   .schedule-tabs button, .faq-question, .button { transition: none; }
 }
+
+
+.signup {
+  position: relative;
+}
+
+.signup-list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 100%;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #202020;
+  border: 1px solid #414141;
+  z-index: 6;
+}
+
+.signup-list button {
+  width: 100%;
+  padding: 18px 24px;
+  background: transparent;
+  color: #f2f0e9;
+  text-align: left;
+}
+
+.signup-list button:hover {
+  color: #ff5500;
+}
+
+.header-button::after {
+  content: "▾";
+  margin-left: 12px;
+}
+
+.header-button.active::after {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 600px) {
+  .signup-list button {
+    font-size: 14px;
+    padding: 15px;
+  }
+}

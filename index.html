@@ -16,7 +16,18 @@
       <a href="#format">Формат</a>
       <a href="#schedule">Расписание</a>
     </nav>
-    <button class="button header-button" data-open-form>Регистрация</button>
+    <div class="signup">
+      <button class="button header-button" data-signup-toggle
+            aria-expanded="false" aria-controls="signup-list">
+      Регистрация
+      </button>
+
+      <ul class="signup-list" id="signup-list" hidden>
+        <li>
+          <button data-open-form>Подать заявку</button>
+        </li>
+      </ul>
+    </div>
   </header>
 
   <main>

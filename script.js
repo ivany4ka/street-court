@@ -17,9 +17,9 @@ function initMarquee() {
 }
 
 // Каждый компонент подключается своей функцией. Библиотеки не нужны.
-function initMenu() {
-  const button = document.querySelector('[data-menu-toggle]');
-  const menu = document.querySelector('[data-menu]');
+function initMenu(selector) {
+  const button = document.querySelector(selector);
+  const menu = document.getElementById(button.getAttribute('aria-controls'));
 
   function setOpen(open) {
     menu.hidden = !open;
@@ -30,7 +30,7 @@ function initMenu() {
   button.addEventListener('click', function () {
     setOpen(menu.hidden);
   });
-  menu.querySelectorAll('a').forEach(function (link) {
+  menu.querySelectorAll('a, button').forEach(function (link) {
     link.addEventListener('click', function () { setOpen(false); });
   });
   document.addEventListener('keydown', function (event) {
@@ -140,7 +140,11 @@ function initModal() {
 
   document.querySelectorAll('[data-open-form]').forEach(function (button) {
     button.addEventListener('click', function () {
+    if (button.closest('.signup')) {
+      opener = document.querySelector('[data-signup-toggle]');
+    } else {
       opener = button;
+    }
       modal.showModal();
       document.body.classList.add('modal-open');
     });
@@ -220,7 +224,8 @@ function initCookies() {
   });
 }
 
-initMenu();
+initMenu('[data-menu-toggle]');
+initMenu('[data-signup-toggle]');
 initTabs();
 initAccordion();
 initSlider();
